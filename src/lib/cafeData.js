@@ -299,34 +299,25 @@ export const MENU = [
 // the Special entity (title/description/price/type/image_url/month_label/
 // sort_order), fields left out just don't render on the card.
 //
-// NOTE on images below: the 11 weekday food photos (Mon-Sat breakfast/lunch,
-// everything except the Fri breakfast burrito, which is a real owner photo)
-// are AI-generated stand-ins, not real photos of these dishes. This codebase
-// previously had every AI-generated image stripped out (see the "All
-// AI-generated images have been removed" note on the IMG object above) —
-// the owner explicitly approved bringing AI images back for this batch only.
-// Swap each one for a real photo as it becomes available, and don't mistake
-// these for actual photography of the food when auditing images elsewhere.
+// Dec 2026: owner asked to take the monthly food specials off and replace the
+// drink specials with her Winter Drinks and Holiday Hot Chocolate flyers.
+// Each photo is cropped from her own flyer artwork.
 export const MONTHLY_SPECIALS = [
-  // August Menu — weekly breakfast & lunch rotation, Mon-Sat.
-  { id: 'aug-mon-breakfast', type: 'food', title: 'Monday Breakfast: Waffle Sandwich', description: 'Your choice of meat, egg & cheese served on waffles', image_url: '/images/special-waffle-sandwich.jpg', month_label: 'August Specials', sort_order: 0 },
-  { id: 'aug-mon-lunch', type: 'food', title: 'Monday Lunch: Pizza Melt Panini', description: 'Pesto, marinara, pepperoni, mozzarella cheese', image_url: '/images/special-pizza-melt-panini.jpg', month_label: 'August Specials', sort_order: 1 },
-  { id: 'aug-tue-breakfast', type: 'food', title: 'Tuesday Breakfast: Country Monte Cristo', description: 'Country ham, turkey, Swiss cheese, served with raspberry jam', image_url: '/images/special-country-monte-cristo.jpg', month_label: 'August Specials', sort_order: 2 },
-  { id: 'aug-tue-lunch', type: 'food', title: 'Tuesday Lunch: Chicken Salad Wrap', description: 'Chicken salad, lettuce, tomato, garlic aioli, banana peppers', image_url: '/images/special-chicken-salad-wrap.jpg', month_label: 'August Specials', sort_order: 3 },
-  { id: 'aug-wed-breakfast', type: 'food', title: 'Wednesday Breakfast: Steak, Egg & Cheese Biscuit', image_url: '/images/special-steak-egg-cheese-biscuit.jpg', month_label: 'August Specials', sort_order: 4 },
-  { id: 'aug-wed-lunch', type: 'food', title: 'Wednesday Lunch: BLT Supreme', description: 'Bacon, lettuce, tomato, avocado, pepper jack cheese, garlic aioli', image_url: '/images/special-blt-supreme.jpg', month_label: 'August Specials', sort_order: 5 },
-  { id: 'aug-thu-breakfast', type: 'food', title: 'Thursday Breakfast: Maple Bacon, Egg & Cheese Pinwheels', image_url: '/images/special-maple-bacon-pinwheels.jpg', month_label: 'August Specials', sort_order: 6 },
-  { id: 'aug-thu-lunch', type: 'food', title: 'Thursday Lunch: Buffalo Chicken Croissant', description: 'Buffalo chicken, pepper jack cheese, lettuce, tomato, onion', image_url: '/images/special-buffalo-chicken-croissant.jpg', month_label: 'August Specials', sort_order: 7 },
-  { id: 'aug-fri-breakfast', type: 'food', title: 'Friday Breakfast: Steak, Egg & Cheese Burrito', description: 'Toasted, served with salsa & sour cream', image_url: IMG.breakfastBurrito, month_label: 'August Specials', sort_order: 8 },
-  { id: 'aug-fri-lunch', type: 'food', title: 'Friday Lunch: Steakhouse Melt', description: 'Steak, caramelized onions, Swiss, mushrooms, garlic aioli', image_url: '/images/special-steakhouse-melt.jpg', month_label: 'August Specials', sort_order: 9 },
-  { id: 'aug-sat-breakfast', type: 'food', title: 'Saturday Breakfast: Loaded Double Whammy', description: 'Biscuits & gravy with maple bacon bits, served with scrambled eggs & cheese', image_url: '/images/special-loaded-double-whammy.jpg', month_label: 'August Specials', sort_order: 10 },
-  { id: 'aug-sat-lunch', type: 'food', title: 'Saturday Lunch: Spicy Pig Panini', description: 'Pepper jam, pimento cheese, country ham and bacon', image_url: '/images/special-spicy-pig-panini.jpg', month_label: 'August Specials', sort_order: 11 },
-  // August Drink Menu — images cropped from the owner's own flyer artwork.
-  { id: 'aug-drink-chai', type: 'drink', title: 'Golden Harvest Chai', image_url: '/images/special-golden-harvest-chai.jpg', month_label: 'August Specials', sort_order: 0 },
-  { id: 'aug-drink-matcha', type: 'drink', title: 'Sweet Peach Matcha', image_url: '/images/special-sweet-peach-matcha.jpg', month_label: 'August Specials', sort_order: 1 },
-  { id: 'aug-drink-sunflower', type: 'drink', title: 'Sunflower Latte', image_url: '/images/special-sunflower-latte.jpg', month_label: 'August Specials', sort_order: 2 },
-  { id: 'aug-drink-maple-pecan', type: 'drink', title: 'Maple Pecan Latte', image_url: '/images/special-maple-pecan-latte.jpg', month_label: 'August Specials', sort_order: 3 },
-  { id: 'aug-drink-blackberry-lavender', type: 'drink', title: 'Blackberry Lavender Latte', image_url: '/images/special-blackberry-lavender-latte.jpg', month_label: 'August Specials', sort_order: 4 },
+  // Winter Drinks, Christmas Collection.
+  { id: 'winter-peppermint-bark', type: 'drink', title: 'Peppermint Bark', description: 'Available as a latte, matcha or chai. Try any four as a flight for $15.99.', image_url: '/images/winter-peppermint-bark.jpg', month_label: 'Christmas Collection', sort_order: 0 },
+  { id: 'winter-christmas-tree-cake', type: 'drink', title: 'Christmas Tree Cake', description: 'Available as a latte, matcha or chai. Try any four as a flight for $15.99.', image_url: '/images/winter-christmas-tree-cake.jpg', month_label: 'Christmas Collection', sort_order: 1 },
+  { id: 'winter-gingerbread', type: 'drink', title: 'Gingerbread', description: 'Available as a latte, matcha or chai. Try any four as a flight for $15.99.', image_url: '/images/winter-gingerbread.jpg', month_label: 'Christmas Collection', sort_order: 2 },
+  { id: 'winter-cookie-dough-christmas', type: 'drink', title: 'Cookie Dough Christmas', description: 'Available as a latte, matcha or chai. Try any four as a flight for $15.99.', image_url: '/images/winter-cookie-dough-christmas.jpg', month_label: 'Christmas Collection', sort_order: 3 },
+  { id: 'winter-santas-cookies-and-cream', type: 'drink', title: "Santa's Cookies and Cream", description: 'Available as a latte, matcha or chai. Try any four as a flight for $15.99.', image_url: '/images/winter-santas-cookies-and-cream.jpg', month_label: 'Christmas Collection', sort_order: 4 },
+  { id: 'winter-cranberry-joy', type: 'drink', title: 'Cranberry Joy', description: 'Available as a latte, matcha or chai. Try any four as a flight for $15.99.', image_url: '/images/winter-cranberry-joy.jpg', month_label: 'Christmas Collection', sort_order: 5 },
+  // Holiday Hot Chocolate Collection.
+  { id: 'cocoa-candy-cane', type: 'drink', title: 'Candy Cane Cocoa', description: 'Holiday hot chocolate. Try any four as a mini hot chocolate flight for $15.99.', image_url: '/images/cocoa-candy-cane.jpg', month_label: 'Hot Chocolate Collection', sort_order: 6 },
+  { id: 'cocoa-gingerbread-hug', type: 'drink', title: 'Gingerbread Hug', description: 'Holiday hot chocolate. Try any four as a mini hot chocolate flight for $15.99.', image_url: '/images/cocoa-gingerbread-hug.jpg', month_label: 'Hot Chocolate Collection', sort_order: 7 },
+  { id: 'cocoa-santas-salted-caramel', type: 'drink', title: "Santa's Salted Caramel Cocoa", description: 'Holiday hot chocolate. Try any four as a mini hot chocolate flight for $15.99.', image_url: '/images/cocoa-santas-salted-caramel.jpg', month_label: 'Hot Chocolate Collection', sort_order: 8 },
+  { id: 'cocoa-grinch', type: 'drink', title: 'Grinch Cocoa', description: 'Holiday hot chocolate. Try any four as a mini hot chocolate flight for $15.99.', image_url: '/images/cocoa-grinch.jpg', month_label: 'Hot Chocolate Collection', sort_order: 9 },
+  { id: 'cocoa-frosty-fireside-smores', type: 'drink', title: "Frosty Fireside S'mores", description: 'Holiday hot chocolate. Try any four as a mini hot chocolate flight for $15.99.', image_url: '/images/cocoa-frosty-fireside-smores.jpg', month_label: 'Hot Chocolate Collection', sort_order: 10 },
+  { id: 'cocoa-cozy-cookie-butter', type: 'drink', title: 'Cozy Cookie Butter Cocoa', description: 'Holiday hot chocolate. Try any four as a mini hot chocolate flight for $15.99.', image_url: '/images/cocoa-cozy-cookie-butter.jpg', month_label: 'Hot Chocolate Collection', sort_order: 11 },
+  { id: 'cocoa-reindeer-reeses', type: 'drink', title: "Reindeer Reese's Cocoa", description: 'Holiday hot chocolate. Try any four as a mini hot chocolate flight for $15.99.', image_url: '/images/cocoa-reindeer-reeses.jpg', month_label: 'Hot Chocolate Collection', sort_order: 12 },
 ];
 
 // Most Loved strip on Home. Keep photographed items first: the homepage strip
